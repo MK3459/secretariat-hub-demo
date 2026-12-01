@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#6f55a5">
+<title>Secretariat Hub — Presentation Demo</title>
+<style>
+:root{--purple:#7056a6;--purple2:#8d78bd;--lav:#eee9f7;--ink:#28243a;--muted:#777387;--line:#e9e5ef;--bg:#f7f5fa;--white:#fff;--green:#278567;--red:#c45e67;--amber:#b98235;--shadow:0 10px 30px rgba(48,35,75,.07)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.5 Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}button,input,select,textarea{font:inherit}button{cursor:pointer}.app{min-height:100vh;display:grid;grid-template-columns:252px 1fr}.sidebar{background:#fff;border-right:1px solid var(--line);padding:24px 16px;display:flex;flex-direction:column;gap:22px}.brand{display:flex;align-items:center;gap:11px;padding:0 9px}.brandmark{width:38px;height:38px;border-radius:13px;background:linear-gradient(135deg,#7359a8,#b4a2d5);display:grid;place-items:center;color:white;font-size:19px;box-shadow:0 5px 14px #8068b44a}.brand strong{font-size:16px;letter-spacing:-.3px}.brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:1.4px;text-transform:uppercase}.nav-label{font-size:10px;font-weight:800;color:#aaa5b5;text-transform:uppercase;letter-spacing:1.2px;padding:0 11px;margin-bottom:5px}.nav{display:grid;gap:4px}.nav button{border:0;background:transparent;color:#6d687b;padding:11px 12px;border-radius:11px;text-align:left;display:flex;align-items:center;gap:12px;font-weight:600}.nav button:hover{background:#f7f4fb}.nav button.active{background:var(--lav);color:var(--purple)}.nav .ico{width:19px;text-align:center;font-size:16px}.side-bottom{margin-top:auto;border-top:1px solid var(--line);padding:16px 7px 0}.rolebox{background:#f8f6fb;border:1px solid var(--line);border-radius:12px;padding:11px}.rolebox label{display:block;font-size:10px;color:var(--muted);font-weight:800;text-transform:uppercase;margin-bottom:5px}.rolebox select{width:100%;border:0;background:transparent;color:var(--ink);font-weight:650;outline:none}.rolebox small{display:block;color:var(--muted);font-size:10px;margin-top:5px}.main{min-width:0}.topbar{height:72px;background:#ffffffd9;backdrop-filter:blur(12px);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 34px;position:sticky;top:0;z-index:5}.crumb{color:var(--muted);font-size:12px}.topright{display:flex;align-items:center;gap:12px}.pill{padding:6px 10px;border-radius:99px;background:#f1edf8;color:var(--purple);font-size:11px;font-weight:750}.avatar{width:34px;height:34px;border-radius:50%;background:#e8e0f3;color:var(--purple);display:grid;place-items:center;font-weight:800}.content{padding:30px 34px 55px;max-width:1450px;margin:auto}.pagehead{display:flex;justify-content:space-between;align-items:flex-start;gap:15px;margin-bottom:24px}.eyebrow{color:var(--purple);font-size:10px;letter-spacing:1.5px;font-weight:850;text-transform:uppercase}.pagehead h1{font-size:27px;letter-spacing:-.8px;margin:4px 0 5px}.sub{color:var(--muted);margin:0}.actions{display:flex;gap:8px;flex-wrap:wrap}.btn{border:1px solid var(--line);background:white;color:var(--ink);border-radius:10px;padding:9px 13px;font-weight:700;font-size:12px}.btn:hover{transform:translateY(-1px);box-shadow:var(--shadow)}.btn.primary{background:var(--purple);border-color:var(--purple);color:white}.btn.soft{background:var(--lav);border-color:var(--lav);color:var(--purple)}.btn.danger{color:var(--red)}.grid{display:grid;gap:15px}.stats{grid-template-columns:repeat(4,minmax(0,1fr));margin-bottom:18px}.card{background:white;border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:0 3px 12px rgba(48,35,75,.025)}.stat{display:flex;justify-content:space-between;align-items:flex-start}.stat .label{font-size:11px;color:var(--muted);font-weight:700}.stat .num{font-size:27px;font-weight:800;letter-spacing:-1px;margin-top:7px}.stat .symbol{width:34px;height:34px;border-radius:11px;background:var(--lav);color:var(--purple);display:grid;place-items:center}.stat-foot{font-size:10px;color:var(--muted);margin-top:3px}.two{grid-template-columns:1.25fr .85fr}.three{grid-template-columns:repeat(3,minmax(0,1fr))}.section-title{display:flex;justify-content:space-between;align-items:center;margin-bottom:13px}.section-title h3{margin:0;font-size:14px}.section-title span{font-size:11px;color:var(--muted)}.dept-list{display:grid;gap:14px}.dept-row{display:grid;grid-template-columns:1fr auto;gap:6px;align-items:center}.dept-name{font-weight:700;font-size:12px}.dept-meta{color:var(--muted);font-size:10px}.bar{height:7px;background:#f0edf4;border-radius:99px;overflow:hidden;grid-column:1/-1}.bar i{display:block;height:100%;border-radius:99px;background:var(--dept,#8b75b8)}.task-list{display:grid;gap:9px}.task{border:1px solid var(--line);border-radius:12px;padding:12px;display:flex;justify-content:space-between;gap:12px;align-items:center}.task-main{min-width:0}.task-title{font-weight:750;font-size:12px}.task-meta{font-size:10px;color:var(--muted);margin-top:3px}.tag{display:inline-flex;align-items:center;border-radius:99px;padding:4px 8px;font-size:10px;font-weight:750;white-space:nowrap;background:#f2eff7;color:#74618f}.tag.done{background:#e8f5ef;color:var(--green)}.tag.late{background:#fff0ef;color:var(--red)}.tag.progress{background:#fff6e8;color:var(--amber)}.empty{padding:26px;text-align:center;color:var(--muted);border:1px dashed #dcd5e8;border-radius:13px;font-size:12px}.dept-cards{grid-template-columns:repeat(2,minmax(0,1fr))}.dept-card{border-top:4px solid var(--dept);cursor:pointer}.dept-card h3{margin:0 0 4px;font-size:14px}.dept-card p{margin:0;color:var(--muted);font-size:11px}.dept-metrics{display:flex;gap:18px;margin-top:16px}.dept-metrics strong{display:block;font-size:19px}.dept-metrics small{font-size:10px;color:var(--muted)}.tablewrap{overflow:auto;border:1px solid var(--line);border-radius:13px;background:white}table{width:100%;border-collapse:collapse;min-width:650px}th,td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--line);font-size:11px}th{color:var(--muted);font-size:10px;text-transform:uppercase;letter-spacing:.7px;background:#fbfafc}tr:last-child td{border-bottom:0}.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}.field{display:grid;gap:5px}.field label{font-size:10px;font-weight:800;color:#716b80}.field input,.field select,.field textarea{width:100%;border:1px solid #e5e0ec;background:white;border-radius:9px;padding:10px 11px;outline:none;color:var(--ink)}.field input:focus,.field select:focus,.field textarea:focus{border-color:#9d8ac2;box-shadow:0 0 0 3px #eee9f7}.field textarea{min-height:76px;resize:vertical}.field small{color:var(--muted);font-size:10px}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.span2{grid-column:1/-1}.modalback{position:fixed;inset:0;background:#211a30a6;display:none;align-items:center;justify-content:center;padding:16px;z-index:20}.modalback.show{display:flex}.modal{background:white;width:min(590px,100%);max-height:90vh;overflow:auto;border-radius:18px;padding:22px;box-shadow:0 25px 80px #1e17304a}.modalhead{display:flex;justify-content:space-between;align-items:center;margin-bottom:17px}.modalhead h2{margin:0;font-size:18px}.x{border:0;background:#f4f1f7;border-radius:8px;width:30px;height:30px;font-size:18px;color:var(--muted)}.modalfoot{display:flex;justify-content:flex-end;gap:8px;margin-top:18px}.report{max-width:850px}.report h2{font-size:18px;margin:0}.report h4{margin:17px 0 6px;font-size:12px}.report ul{padding-left:19px;margin:5px 0;color:#514b61;font-size:12px}.report p{font-size:12px;color:#514b61}.report-head{border-bottom:1px solid var(--line);padding-bottom:14px}.report-head small{color:var(--purple);font-size:10px;letter-spacing:1.2px;font-weight:850}.report textarea{width:100%;border:1px solid var(--line);border-radius:10px;padding:10px;min-height:55px;margin-top:5px}.report-section{padding:2px 0 12px;border-bottom:1px solid var(--line)}.muted{color:var(--muted)}.notice{background:#f8f5fc;border:1px solid #e7def3;color:#62547e;border-radius:12px;padding:12px 14px;font-size:11px;margin-bottom:16px}.notice strong{color:#51416f}.dept-theme-training{--dept:#9b83c5}.dept-theme-marketing{--dept:#9b647f}.dept-theme-hr{--dept:#b99b73}.dept-theme-sgpm{--dept:#6f83b7}.memberchips{display:flex;gap:5px;flex-wrap:wrap}.chip{background:#f2eff7;border-radius:99px;padding:4px 8px;font-size:10px}.hidden{display:none!important}.footer-note{font-size:10px;color:var(--muted);margin-top:16px}.mobile-menu{display:none}
+@media(max-width:900px){.app{grid-template-columns:1fr}.sidebar{position:fixed;left:-270px;top:0;bottom:0;width:252px;z-index:15;transition:left .2s;box-shadow:var(--shadow)}.sidebar.open{left:0}.mobile-menu{display:inline-flex}.topbar{padding:0 17px}.content{padding:22px 17px 40px}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.two{grid-template-columns:1fr}.topright .pill{display:none}}
+@media(max-width:560px){.pagehead{display:block}.pagehead .actions{margin-top:13px}.pagehead h1{font-size:23px}.dept-cards,.three{grid-template-columns:1fr}.formgrid{grid-template-columns:1fr}.span2{grid-column:auto}.stats{gap:9px}.card{padding:14px}.stat .num{font-size:23px}.task{align-items:flex-start}.task .actions{flex-direction:column}.topbar{height:62px}}
+
+/* Authentication layer */
+.auth-screen{min-height:100vh;display:grid;place-items:center;padding:24px;background:radial-gradient(circle at 15% 10%,#eee8f7 0,transparent 34%),radial-gradient(circle at 90% 90%,#e8e1f3 0,transparent 32%),var(--bg)}
+.auth-card{width:min(430px,100%);background:#fff;border:1px solid var(--line);border-radius:22px;padding:30px;box-shadow:0 18px 55px rgba(48,35,75,.10)}
+.auth-brand{display:flex;align-items:center;gap:12px;margin-bottom:25px}.auth-brand .brandmark{width:46px;height:46px;font-size:22px}.auth-brand strong{font-size:19px}.auth-brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:1.3px;text-transform:uppercase}
+.auth-card h1{font-size:25px;letter-spacing:-.6px;margin:0 0 6px}.auth-intro{color:var(--muted);font-size:13px;margin:0 0 22px}.auth-form{display:grid;gap:14px}.auth-form .field label{font-size:11px}.auth-form .field input{padding:12px}.auth-submit{width:100%;padding:12px;font-size:13px}.auth-error{display:none;background:#fff0ef;color:#a53f49;border:1px solid #f3d4d5;padding:10px 12px;border-radius:10px;font-size:12px}.auth-error.show{display:block}.auth-success{display:none;background:#edf8f2;color:#276b50;border:1px solid #d5ecdf;padding:10px 12px;border-radius:10px;font-size:12px}.auth-success.show{display:block}.auth-links{display:flex;justify-content:space-between;align-items:center;margin-top:15px;font-size:11px}.auth-link{border:0;background:none;padding:4px 0;color:var(--purple);font-weight:700;cursor:pointer}.auth-foot{margin-top:22px;padding-top:15px;border-top:1px solid var(--line);font-size:10px;color:var(--muted);text-align:center}.account-actions{display:flex;align-items:center;gap:8px}.account-email{font-size:11px;color:var(--muted);max-width:180px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:560px){.auth-card{padding:23px}.account-email{display:none}}
+</style>
+</head>
+<body>
+
+<div class="app" id="workspaceApp">
+<aside class="sidebar" id="sidebar">
+  <div class="brand"><div class="brandmark">✦</div><div><strong>Secretariat Hub</strong><small>One team · One direction</small></div></div>
+  <div>
+    <div class="nav-label">Workspace</div>
+    <nav class="nav" id="mainNav">
+      <button data-page="dashboard" class="active"><span class="ico">⌂</span>Overview</button>
+      <button data-page="tasks"><span class="ico">✓</span>Tasks</button>
+      <button data-page="departments"><span class="ico">▦</span>Departments</button>
+      <button data-page="members"><span class="ico">♙</span>Members</button>
+      <button data-page="agenda"><span class="ico">▣</span>Agenda</button>
+      <button data-page="needs"><span class="ico">◇</span>Needs & resources</button>
+      <button data-page="reports"><span class="ico">▤</span>Weekly report</button>
+    </nav>
+  </div>
+  <div class="side-bottom">
+    <div class="rolebox"><label for="demoRole">Demo role preview</label><select id="demoRole" aria-label="Preview workspace role"><option value="sgpm">SGPM&ER · Administrator</option><option value="eb">Executive Board · Supervisor</option><option value="training">Training Secretary</option><option value="marketing">Marketing Secretary</option><option value="hr">HR Secretary</option></select><small>Switch roles to preview different access levels. This is not a real login.</small></div>
+    <div class="footer-note">Presentation demo · Illustrative data only</div>
+  </div>
+</aside>
+<main class="main">
+  <header class="topbar">
+    <div style="display:flex;align-items:center;gap:12px"><button class="btn mobile-menu" id="menuBtn">☰</button><div class="crumb">Workspace / <strong id="crumb">Overview</strong></div></div>
+    <div class="topright"><span class="pill">PRESENTATION DEMO · SAMPLE DATA</span><span class="pill" id="rolePill">SGPM&ER · Administrator</span><div class="avatar" id="avatar">P</div></div>
+  </header>
+  <div class="content" id="content"></div>
+</main>
+</div>
+
+<div class="modalback" id="modalBack"><div class="modal"><div class="modalhead"><h2 id="modalTitle">New task</h2><button class="x" id="closeModal">×</button></div><div id="modalBody"></div><div class="modalfoot"><button class="btn" id="cancelModal">Cancel</button><button class="btn primary" id="saveModal">Save</button></div></div></div>
+
+<script>
+// Standalone presentation demo: no authentication, external database, or network calls.
+const DEPTS=[
+ {id:'training',name:'Training and Academic Affairs',short:'Training & Academic Affairs',color:'#9b83c5',cls:'dept-theme-training'},
+ {id:'marketing',name:'Marketing',short:'Marketing',color:'#9b647f',cls:'dept-theme-marketing'},
+ {id:'hr',name:'Human Resources',short:'Human Resources',color:'#b99b73',cls:'dept-theme-hr'},
+ {id:'sgpm',name:'SGPM&ER',short:'SGPM&ER',color:'#6f83b7',cls:'dept-theme-sgpm'}
+];
+const ROLE_NAMES={sgpm:'SGPM&ER · Administrator',eb:'Executive Board · Supervisor',training:'Training Secretary',marketing:'Marketing Secretary',hr:'HR Secretary'};
+const seed={
+ tasks:[
+  {id:1,title:'Prepare the upcoming training session',dept:'training',assignees:['Member A','Member B'],deadline:future(3),priority:'High',status:'In progress',project:'Training cycle',created:dateOffset(-1),updated:dateOffset(-1),notes:'Prepare materials and session outline.'},
+  {id:2,title:'Prepare social media announcement',dept:'marketing',assignees:['Member C'],deadline:future(2),priority:'Medium',status:'Not started',project:'Upcoming event',created:dateOffset(-2),updated:dateOffset(-2),notes:''},
+  {id:3,title:'Update volunteer contact list',dept:'hr',assignees:['Member D'],deadline:dateOffset(-2),priority:'Medium',status:'In progress',project:'Member coordination',created:dateOffset(-5),updated:dateOffset(-1),notes:''},
+  {id:4,title:'Coordinate external partnership follow-up',dept:'sgpm',assignees:['Member E'],deadline:future(5),priority:'High',status:'Completed',project:'Partnerships',created:dateOffset(-4),updated:dateOffset(-1),completedAt:dateOffset(-1),notes:''}
+ ],
+ members:[
+  {id:1,name:'Member A',dept:'training'},{id:2,name:'Member B',dept:'training'},
+  {id:3,name:'Member C',dept:'marketing'},{id:4,name:'Member D',dept:'hr'},{id:5,name:'Member E',dept:'sgpm'}
+ ],
+ agenda:[{id:1,title:'Secretariat coordination meeting',date:future(4),time:'15:00',dept:'sgpm',notes:'Review departmental priorities.'}],
+ needs:[{id:1,title:'Training materials',dept:'training',quantity:'Printed handouts',status:'To arrange',notes:''}]
+};
+function dateOffset(n){let d=new Date();d.setDate(d.getDate()+n);return d.toISOString().slice(0,10)}
+function future(n){return dateOffset(n)}
+let data=JSON.parse(JSON.stringify(seed));
+let role='sgpm',page='dashboard',modalAction=null,writeEnabled=true;
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const dept=id=>DEPTS.find(d=>d.id===id)||DEPTS[3];
+const save=()=>{}; // Demo edits exist only in this browser session and reset on refresh.
+const isGlobal=()=>role==='sgpm'||role==='eb';
+const canManageAccounts=()=>role==='sgpm';
+const visibleDept=()=>role==='sgpm'?'sgpm':role==='eb'?null:role;
+const allowedDept=id=>isGlobal()||id===role;
+const myDept=()=>role==='sgpm'?'sgpm':role;
+const tasksVisible=()=>data.tasks.filter(t=>allowedDept(t.dept));
+const statusClass=s=>s==='Completed'?'done':s==='Overdue'?'late':'progress';
+const fmt=d=>d?new Date(d+'T12:00:00').toLocaleDateString(undefined,{day:'numeric',month:'short',year:'numeric'}):'—';
+const completed=t=>t.status==='Completed';
+const overdue=t=>!completed(t)&&t.deadline<dateOffset(0);
+const doneRate=arr=>arr.length?Math.round(arr.filter(completed).length/arr.length*100):0;
+const deptName=id=>dept(id).name;
+function setRole(r){if(!ROLE_NAMES[r])return;role=r;$('demoRole').value=r;render();}
+
+function navPage(p){page=p;$('sidebar').classList.remove('open');render()}
+function render(){
+ $('rolePill').textContent=ROLE_NAMES[role];$('avatar').textContent=role==='eb'?'E':role==='sgpm'?'P':role[0].toUpperCase();
+ document.querySelectorAll('#mainNav button').forEach(b=>b.classList.toggle('active',b.dataset.page===page));
+ const names={dashboard:'Overview',tasks:'Tasks',departments:'Departments',members:'Members',agenda:'Agenda',needs:'Needs & resources',reports:'Weekly report'};
+ $('crumb').textContent=names[page]||'Overview';
+ document.querySelector('[data-page="departments"]').classList.toggle('hidden',!isGlobal());
+ let content=page==='dashboard'?dashboard():page==='tasks'?tasksPage():page==='departments'?departmentsPage():page==='members'?membersPage():page==='agenda'?agendaPage():page==='needs'?needsPage():reportsPage();
+ $('content').innerHTML='<div class="notice"><strong>Presentation demo — illustrative sample data.</strong> This is a standalone prototype. No real member records or database are connected. Any changes you make are temporary and reset when the page is refreshed.</div>'+content;
+ bindPage();
+}
+function head(title,sub,button=''){return `<div class="pagehead"><div><div class="eyebrow">Secretariat Hub</div><h1>${title}</h1><p class="sub">${sub}</p></div><div class="actions">${button}</div></div>`}
+function stat(label,num,foot,symbol){return `<div class="card"><div class="stat"><div><div class="label">${label}</div><div class="num">${num}</div><div class="stat-foot">${foot}</div></div><div class="symbol">${symbol}</div></div></div>`}
+function dashboard(){
+ let ts=tasksVisible(),d=role==='eb'?null:myDept(),list=d?ts.filter(t=>t.dept===d):ts;
+ let done=list.filter(completed).length,pend=list.filter(t=>!completed(t)&&!overdue(t)).length,late=list.filter(overdue).length,rate=doneRate(list);
+ let scope=d?deptName(d):'All departments · supervision view';
+ let deptBlock=isGlobal()?`<div class="card"><div class="section-title"><h3>Department overview</h3><span>Department-level progress only</span></div><div class="dept-list">${DEPTS.map(x=>{let a=data.tasks.filter(t=>t.dept===x.id),dn=a.filter(completed).length;return `<div class="dept-row"><div><div class="dept-name">${x.name}</div><div class="dept-meta">${dn} of ${a.length} tasks completed · ${a.filter(overdue).length} overdue</div></div><strong style="font-size:12px">${doneRate(a)}%</strong><div class="bar"><i style="width:${doneRate(a)}%;--dept:${x.color}"></i></div></div>`}).join('')}</div></div>`:'';
+ let recent=[...list].sort((a,b)=>(b.updated||'').localeCompare(a.updated||'')).slice(0,5);
+ return `${head(role==='eb'?'Global supervision':'Welcome to your workspace',scope,`<button class="btn primary" data-action="new-task">＋ New task</button>`)}
+ <div class="notice"><strong>${role==='eb'?'Supervision access':'Department workspace'}:</strong> ${role==='eb'?'You can view every department, its tasks and department-level statistics. Account management is reserved for SGPM&ER.':'You manage your department and validate task completion. SGPM&ER also has global supervision access.'}</div>
+ <div class="grid stats">${stat('Tasks completed',done,'Validated by the Secretary','✓')}${stat('In progress / not started',pend,'Within this view','◷')}${stat('Overdue tasks',late,'Require follow-up','!')}${stat('Department completion',rate+'%','This department only','↗')}</div>
+ <div class="grid two"><div class="card"><div class="section-title"><h3>${d?'Your department tasks':'Recent tasks across departments'}</h3><span>${list.length} total</span></div><div class="task-list">${recent.length?recent.map(taskItem).join(''):'<div class="empty">No tasks yet. Add your first task to get started.</div>'}</div></div>${isGlobal()?deptBlock:`<div class="card"><div class="section-title"><h3>Department reminders</h3><span>Upcoming</span></div>${remindersFor(d)}</div>`}</div>
+ ${role==='eb'?'<p class="footer-note">No Secretariat-wide performance score is calculated. Department figures remain separate.</p>':''}`;
+}
+function taskItem(t){return `<div class="task"><div class="task-main"><div class="task-title">${esc(t.title)}</div><div class="task-meta">${dept(t.dept).short} · ${esc((t.assignees||[]).join(', ')||'Unassigned')} · Due ${fmt(t.deadline)}</div></div><span class="tag ${statusClass(overdue(t)?'Overdue':t.status)}">${overdue(t)?'Overdue':t.status}</span></div>`}
+function remindersFor(d){let upcoming=data.tasks.filter(t=>t.dept===d&&!completed(t)).sort((a,b)=>a.deadline.localeCompare(b.deadline)).slice(0,4);return upcoming.length?`<div class="task-list">${upcoming.map(t=>`<div class="task"><div class="task-main"><div class="task-title">${esc(t.title)}</div><div class="task-meta">Due ${fmt(t.deadline)}</div></div><span class="tag ${overdue(t)?'late':'progress'}">${overdue(t)?'Late':'Upcoming'}</span></div>`).join('')}</div>`:'<div class="empty">No pending tasks.</div>'}
+function tasksPage(){
+ let arr=tasksVisible();
+ return `${head('Tasks','Create, assign and follow up on department work.',`<button class="btn primary" data-action="new-task">＋ Create task</button>`)}
+ <div class="filters"><input id="taskSearch" placeholder="Search tasks…" style="max-width:240px"><select id="taskDept" ${!isGlobal()?'disabled':''}><option value="">All visible departments</option>${DEPTS.filter(d=>allowedDept(d.id)).map(d=>`<option value="${d.id}">${d.name}</option>`).join('')}</select><select id="taskStatus"><option value="">All statuses</option><option>Not started</option><option>In progress</option><option>Completed</option><option>Overdue</option></select></div>
+ <div class="tablewrap"><table><thead><tr><th>Task</th><th>Department</th><th>Assigned to</th><th>Deadline</th><th>Priority</th><th>Status</th><th>Action</th></tr></thead><tbody id="taskRows">${taskRows(arr)}</tbody></table></div>
+ <p class="footer-note">Only the department Secretary (or SGPM&ER for their own department) can mark a task as completed. In this prototype, role preview simulates this rule.</p>`;
+}
+function taskRows(arr){return arr.length?arr.map(t=>`<tr><td><strong>${esc(t.title)}</strong>${t.project?`<div class="muted">${esc(t.project)}</div>`:''}</td><td>${dept(t.dept).short}</td><td>${esc((t.assignees||[]).join(', ')||'—')}</td><td>${fmt(t.deadline)}</td><td>${esc(t.priority)}</td><td><span class="tag ${statusClass(overdue(t)?'Overdue':t.status)}">${overdue(t)?'Overdue':t.status}</span></td><td><button class="btn soft" data-action="edit-task" data-id="${t.id}">Open</button></td></tr>`).join(''):'<tr><td colspan="7"><div class="empty">No tasks match this view.</div></td></tr>'}
+function departmentsPage(){return `${head('Departments','Global supervision without a combined Secretariat performance score.')}
+<div class="grid dept-cards">${DEPTS.map(d=>{let a=data.tasks.filter(t=>t.dept===d.id);return `<div class="card dept-card ${d.cls}" style="--dept:${d.color}" data-dept="${d.id}"><h3>${d.name}</h3><p>Department dashboard</p><div class="dept-metrics"><div><strong>${a.length}</strong><small>Total tasks</small></div><div><strong>${a.filter(completed).length}</strong><small>Completed</small></div><div><strong>${a.filter(overdue).length}</strong><small>Overdue</small></div><div><strong>${doneRate(a)}%</strong><small>Completion</small></div></div><div class="bar" style="margin-top:15px"><i style="width:${doneRate(a)}%;--dept:${d.color}"></i></div></div>`}).join('')}</div><p class="footer-note">Department statistics are kept separate. The platform does not calculate a Secretariat-wide performance score or evaluate Secretaries.</p>`}
+function membersPage(){
+ let d=role==='eb'?null:myDept(),members=data.members.filter(m=>!d||m.dept===d),stats=members.map(m=>{let assigned=data.tasks.filter(t=>t.dept===m.dept&&(t.assignees||[]).includes(m.name));return {...m,assigned,done:assigned.filter(completed).length}});
+ return `${head('Members','Individual contribution is counted through task assignments and Secretary-validated completion.',`<button class="btn primary" data-action="new-member">＋ Add member</button>`)}
+ ${role==='eb'?'<div class="notice">Global supervision view: individual contribution figures are visible by department. The Executive Board cannot edit member records.</div>':''}
+ <div class="tablewrap"><table><thead><tr><th>Member</th><th>Department</th><th>Tasks assigned</th><th>Validated completed</th><th>Open tasks</th></tr></thead><tbody>${stats.length?stats.map(m=>`<tr><td><strong>${esc(m.name)}</strong></td><td>${dept(m.dept).short}</td><td>${m.assigned.length}</td><td><span class="tag done">${m.done}</span></td><td>${m.assigned.length-m.done}</td></tr>`).join(''):'<tr><td colspan="5"><div class="empty">No members added yet.</div></td></tr>'}</tbody></table></div>
+ <p class="footer-note">Members do not need accounts in this first version. Their names are linked to assigned tasks. A shared task assigned to two people counts as an assignment for each person; completion is validated by their department Secretary.</p>`;
+}
+function agendaPage(){let a=data.agenda.filter(x=>allowedDept(x.dept)).sort((x,y)=>x.date.localeCompare(y.date));return `${head('Agenda','Keep department activities and coordination dates in one place.',`<button class="btn primary" data-action="new-agenda">＋ Add event</button>`)}<div class="task-list">${a.length?a.map(x=>`<div class="task"><div class="task-main"><div class="task-title">${esc(x.title)}</div><div class="task-meta">${deptName(x.dept)} · ${fmt(x.date)} · ${esc(x.time||'')}</div>${x.notes?`<div class="task-meta">${esc(x.notes)}</div>`:''}</div><button class="btn" data-action="delete-agenda" data-id="${x.id}">Remove</button></div>`).join(''):'<div class="empty">No agenda entries yet.</div>'}</div>`}
+function needsPage(){let a=data.needs.filter(x=>allowedDept(x.dept));return `${head('Needs & resources','Record materials, resources and support required by each department.',`<button class="btn primary" data-action="new-need">＋ Add need</button>`)}<div class="task-list">${a.length?a.map(x=>`<div class="task"><div class="task-main"><div class="task-title">${esc(x.title)}</div><div class="task-meta">${deptName(x.dept)} · ${esc(x.quantity||'')} · ${esc(x.status)}</div>${x.notes?`<div class="task-meta">${esc(x.notes)}</div>`:''}</div><button class="btn" data-action="delete-need" data-id="${x.id}">Remove</button></div>`).join(''):'<div class="empty">No needs recorded yet.</div>'}</div>`}
+function reportsPage(){
+ let start=dateOffset(-6),end=dateOffset(0),ts=tasksVisible(),range=ts.filter(t=>(t.completedAt||t.updated||t.created)>=start&&(t.completedAt||t.updated||t.created)<=end),done=range.filter(t=>completed(t)),pending=ts.filter(t=>!completed(t)&&!overdue(t)),late=ts.filter(overdue);
+ let per=DEPTS.filter(d=>allowedDept(d.id)).map(d=>{let a=range.filter(t=>t.dept===d.id);return `<li><strong>${d.name}:</strong> ${a.filter(completed).length} completed during the period; ${a.filter(t=>!completed(t)).length} updated but not completed.</li>`}).join('');
+ let individuals={};done.forEach(t=>(t.assignees||[]).forEach(n=>individuals[n]=(individuals[n]||0)+1));
+ let contributions=Object.entries(individuals).sort((a,b)=>b[1]-a[1]).map(([n,c])=>`<li>${esc(n)}: ${c} task${c===1?'':'s'} completed (task-level count).</li>`).join('')||'<li>No completed assignments recorded in this period.</li>';
+ return `${head('Weekly report','A structured information summary for you to review and turn into your own report.',`<button class="btn" data-action="copy-report">Copy summary</button><button class="btn primary" data-action="download-report">Export .txt</button>`)}
+ <div class="notice"><strong>Your reporting workflow:</strong> Hub gathers task data and prepares this outline. You manually write, edit, finalise and send the actual report. Nothing is emailed or sent automatically.</div>
+ <div class="card report" id="reportContent"><div class="report-head"><small>SECRETARIAT HUB · WEEKLY REPORT WORKSHEET</small><h2>Weekly Department Activity Report</h2><p class="muted">Reporting period: ${fmt(start)} – ${fmt(end)}</p></div>
+ <div class="report-section"><h4>1. Overall task overview</h4><ul><li>${done.length} task${done.length===1?'':'s'} marked completed during this reporting period (across visible departments).</li><li>${pending.length} task${pending.length===1?'':'s'} currently in progress or not started.</li><li>${late.length} task${late.length===1?'':'s'} currently overdue.</li></ul><p class="muted">This is a task overview only, not a Secretariat-wide performance score.</p></div>
+ <div class="report-section"><h4>2. Departmental updates</h4><ul>${per||'<li>No departmental updates recorded.</li>'}</ul></div>
+ <div class="report-section"><h4>3. Individual contributions</h4><ul>${contributions}</ul><p class="muted">Counts are based on assigned names on completed tasks; a multi-assignee task may count for each assigned member.</p></div>
+ <div class="report-section"><h4>4. Issues requiring attention</h4><ul>${late.length?late.map(t=>`<li>${esc(t.title)} — ${deptName(t.dept)}, due ${fmt(t.deadline)}.</li>`).join(''):'<li>No overdue tasks recorded at the time this worksheet was generated.</li>'}</ul><textarea placeholder="Add context, obstacles or coordination issues you have identified manually…"></textarea></div>
+ <div class="report-section"><h4>5. Priorities for next week</h4><ul>${pending.slice(0,8).map(t=>`<li>${esc(t.title)} — ${deptName(t.dept)}, deadline ${fmt(t.deadline)}.</li>`).join('')||'<li>Add next week’s priorities here.</li>'}</ul><textarea placeholder="Write your priorities and planned activities…"></textarea></div>
+ <p class="footer-note">This is a draft worksheet generated from current task records. Review it for accuracy and add qualitative context before writing your final report.</p></div>`;
+}
+function bindPage(){
+ document.querySelectorAll('[data-action]').forEach(b=>b.addEventListener('click',()=>action(b.dataset.action,b.dataset.id)));
+ document.querySelectorAll('[data-dept]').forEach(b=>b.addEventListener('click',()=>{page='tasks';render();$('taskDept').value=b.dataset.dept;filterTasks()}));
+ if($('taskSearch'))['taskSearch','taskDept','taskStatus'].forEach(id=>$(id).addEventListener('input',filterTasks));
+}
+function filterTasks(){let arr=tasksVisible(),q=$('taskSearch').value.toLowerCase(),d=$('taskDept').value,s=$('taskStatus').value;arr=arr.filter(t=>(!q||t.title.toLowerCase().includes(q)||(t.assignees||[]).join(' ').toLowerCase().includes(q))&&(!d||t.dept===d)&&(!s||(s==='Overdue'?overdue(t):t.status===s)));$('taskRows').innerHTML=taskRows(arr);bindPage()}
+function action(a,id){
+ if(a==='new-task')return taskModal();
+ if(a==='edit-task')return taskModal(Number(id));
+ if(a==='new-member')return memberModal();
+ if(a==='new-agenda')return agendaModal();
+ if(a==='new-need')return needModal();
+ if(a==='delete-agenda'){data.agenda=data.agenda.filter(x=>x.id!==Number(id));save();render()}
+ if(a==='delete-need'){data.needs=data.needs.filter(x=>x.id!==Number(id));save();render()}
+ if(a==='copy-report'){copyReport();return}
+ if(a==='download-report'){downloadReport();return}
+}
+function openModal(title,body,fn){$('modalTitle').textContent=title;$('modalBody').innerHTML=body;modalAction=fn;$('modalBack').classList.add('show')}
+function closeModal(){$('modalBack').classList.remove('show');modalAction=null}
+function deptOptions(selected){return DEPTS.filter(d=>allowedDept(d.id)).map(d=>`<option value="${d.id}" ${selected===d.id?'selected':''}>${d.name}</option>`).join('')}
+function taskModal(id){
+ let t=id?data.tasks.find(x=>x.id===id):null,d=t?.dept||(role==='eb'?'training':myDept());
+ if(!allowedDept(d))return;
+ if(role==='eb')return alert('Executive Board has supervision access only and cannot create or manage tasks.');
+ let ass=t?.assignees||[];
+ openModal(t?'Task details':'Create a task',`<div class="formgrid">
+ <div class="field span2"><label>Task title *</label><input id="fTitle" value="${esc(t?.title||'')}" placeholder="e.g. Prepare event announcement"></div>
+ <div class="field"><label>Department *</label><select id="fDept">${deptOptions(d)}</select></div>
+ <div class="field"><label>Deadline *</label><input id="fDeadline" type="date" value="${t?.deadline||future(7)}"></div>
+ <div class="field"><label>Assigned members (comma-separated)</label><input id="fAssignees" value="${esc(ass.join(', '))}" placeholder="Member A, Member B"><small>Names are counted individually in contribution statistics.</small></div>
+ <div class="field"><label>Priority</label><select id="fPriority">${['Low','Medium','High','Urgent'].map(x=>`<option ${t?.priority===x?'selected':''}>${x}</option>`).join('')}</select></div>
+ <div class="field"><label>Status</label><select id="fStatus">${['Not started','In progress','Completed'].map(x=>`<option ${t?.status===x?'selected':''}>${x}</option>`).join('')}</select><small>Only the Secretary can validate completion.</small></div>
+ <div class="field"><label>Linked project (optional)</label><input id="fProject" value="${esc(t?.project||'')}" placeholder="e.g. Annual event"></div>
+ <div class="field span2"><label>Notes</label><textarea id="fNotes">${esc(t?.notes||'')}</textarea></div>
+ </div>`,()=>{
+  let title=$('fTitle').value.trim(),deptId=$('fDept').value,deadline=$('fDeadline').value;
+  if(!title||!deadline)return alert('Please enter a task title and deadline.');
+  if(!allowedDept(deptId)||role==='eb')return alert('You cannot manage this department.');
+  let status=$('fStatus').value,old=t?.status,now=dateOffset(0);
+  let item={id:t?.id||Date.now(),title,dept:deptId,deadline,assignees:$('fAssignees').value.split(',').map(x=>x.trim()).filter(Boolean),priority:$('fPriority').value,status,project:$('fProject').value.trim(),notes:$('fNotes').value.trim(),created:t?.created||now,updated:now,completedAt:status==='Completed'?(old==='Completed'?(t.completedAt||now):now):null};
+  if(t){data.tasks=data.tasks.map(x=>x.id===t.id?item:x)}else data.tasks.unshift(item);
+  save();closeModal();render();
+ });
+}
+function memberModal(){let d=role==='eb'?'training':myDept();if(role==='eb')return alert('Executive Board has view-only supervision access.');openModal('Add a department member',`<div class="formgrid"><div class="field span2"><label>Member name *</label><input id="mName" placeholder="Full name"></div><div class="field span2"><label>Department</label><select id="mDept">${deptOptions(d)}</select></div></div><p class="footer-note">Members are records used for task assignment; they do not receive login accounts in this version.</p>`,()=>{let name=$('mName').value.trim(),deptId=$('mDept').value;if(!name)return alert('Enter a name.');if(!allowedDept(deptId)||role==='eb')return alert('You cannot manage this department.');if(data.members.some(m=>m.name.toLowerCase()===name.toLowerCase()&&m.dept===deptId))return alert('This member already exists in this department.');data.members.push({id:Date.now(),name,dept:deptId});save();closeModal();render()})}
+function agendaModal(){if(role==='eb')return alert('Executive Board has view-only supervision access.');let d=myDept();openModal('Add agenda entry',`<div class="formgrid"><div class="field span2"><label>Event title *</label><input id="aTitle"></div><div class="field"><label>Date *</label><input id="aDate" type="date" value="${future(3)}"></div><div class="field"><label>Time</label><input id="aTime" type="time"></div><div class="field span2"><label>Notes</label><textarea id="aNotes"></textarea></div></div>`,()=>{if(!$('aTitle').value.trim()||!$('aDate').value)return alert('Enter a title and date.');data.agenda.push({id:Date.now(),title:$('aTitle').value.trim(),date:$('aDate').value,time:$('aTime').value,dept:d,notes:$('aNotes').value});save();closeModal();render()})}
+function needModal(){if(role==='eb')return alert('Executive Board has view-only supervision access.');let d=myDept();openModal('Add a resource need',`<div class="formgrid"><div class="field span2"><label>Need / resource *</label><input id="nTitle"></div><div class="field"><label>Quantity or details</label><input id="nQty" placeholder="e.g. 30 printed copies"></div><div class="field"><label>Status</label><select id="nStatus"><option>To arrange</option><option>Requested</option><option>Received</option></select></div><div class="field span2"><label>Notes</label><textarea id="nNotes"></textarea></div></div>`,()=>{if(!$('nTitle').value.trim())return alert('Enter a resource need.');data.needs.push({id:Date.now(),title:$('nTitle').value.trim(),dept:d,quantity:$('nQty').value,status:$('nStatus').value,notes:$('nNotes').value});save();closeModal();render()})}
+function reportText(){let el=$('reportContent');return el?el.innerText:''}
+function copyReport(){let text=reportText();if(navigator.clipboard?.writeText)navigator.clipboard.writeText(text).then(()=>alert('Report outline copied. You can now edit it in your own document.')).catch(()=>fallbackCopy(text));else fallbackCopy(text)}
+function fallbackCopy(text){let t=document.createElement('textarea');t.value=text;document.body.appendChild(t);t.select();document.execCommand('copy');t.remove();alert('Report outline copied.')}
+function downloadReport(){let blob=new Blob([reportText()],{type:'text/plain;charset=utf-8'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='Secretariat-weekly-report-outline.txt';a.click();URL.revokeObjectURL(url)}
+$('mainNav').addEventListener('click',e=>{let b=e.target.closest('button[data-page]');if(b)navPage(b.dataset.page)});
+$('closeModal').onclick=closeModal;$('cancelModal').onclick=closeModal;$('saveModal').onclick=()=>{if(modalAction)modalAction()};
+$('demoRole').addEventListener('change',e=>setRole(e.target.value));
+$('modalBack').addEventListener('click',e=>{if(e.target===$('modalBack'))closeModal()});
+$('menuBtn').onclick=()=>$('sidebar').classList.toggle('open');
+// Static demo initialization. All interactions are local and temporary.
+$('demoRole').value=role;
+render();
+</script>
+</body>
+</html>
